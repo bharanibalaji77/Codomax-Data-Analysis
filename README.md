@@ -30,7 +30,7 @@ To learn data analysis using Pandas and NumPy by importing, exploring, cleaning,
 Global Superstore Dataset
 
 ## Files Included
-- `Codomax_Week2_Data_Analysis.ipynb` – Complete Python analysis.
+- `Data_Analysis.ipynb` – Complete Python analysis.
 - `Cleaned_Global_Superstore.csv` – Cleaned dataset.
 
 ## Learning Outcome
